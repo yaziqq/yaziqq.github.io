@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umut Yağcı portföy</title>
+<meta name="claude:search" content="Yapay zekâ ve otomasyon alanında kişisel portföy sayfası. Otomasyon akışları, yapay zekâ ajanları, bir mobil uygulama ve video üretim sistemi gibi projeleri vaka çalışması olarak anlatır. Metro hattı çizimiyle düzenlenmiş, beyaz zeminli, renkli hatlı bir özgeçmiş sitesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111317,#eef0f3);--mute:light-dark(#555b66,#a3a9b4);--line:light-dark(#e3e5e9,#262b33);--soft:light-dark(#f5f6f8,#161a21);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a;--black:light-dark(#111317,#eef0f3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;font-size:18px}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute);padding-block:10px}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
+</style>
+<nav><div class="wrap"><b>Umut Yağcı</b><div class="links"><a href="#projeler">Projeler</a><a href="#beceriler">Beceriler</a><a href="#iletisim">İletişim</a></div></div></nav>
+
+<style>
+.hero .wrap{display:grid;gap:clamp(24px,4vw,48px)}
+.hero h1{font-size:clamp(34px,5.4vw,52px);max-width:18ch}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:62ch;margin:16px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.facts span{border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.metro{background:var(--soft);border-radius:18px;padding:clamp(20px,3vw,36px)}
+.metro h2{font-size:17px;font-weight:700;color:var(--mute);margin-bottom:22px}
+.track{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.track::before{content:"";position:absolute;left:10%;right:10%;top:17px;height:10px;border-radius:6px;background:linear-gradient(90deg,var(--red) 0 25%,var(--blue) 25% 50%,var(--amber) 50% 75%,var(--green) 75% 100%)}
+.track li{position:relative;text-align:center;padding-inline:6px}
+.track i{display:block;width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:var(--bg);border:8px solid var(--c);position:relative}
+.track strong{display:block;font-size:17px}
+.track small{display:block;color:var(--mute);font-size:14px;line-height:1.4;margin-top:4px}
+@media(max-width:760px){
+.track{grid-template-columns:minmax(0,1fr);gap:18px}
+.track::before{left:17px;right:auto;top:10px;bottom:10px;width:10px;height:auto;background:linear-gradient(180deg,var(--red) 0 25%,var(--blue) 25% 50%,var(--amber) 50% 75%,var(--green) 75% 100%)}
+.track li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;text-align:left;align-items:center;padding:0}
+.track i{margin:0}
+}
+</style>
+<header class="band hero"><div class="wrap">
+<div>
+<h1>Yapay zekâ ve otomasyonla çalışan sistemler kuruyorum</h1>
+<p class="lead">İktisat öğrencisiyim. Sıfırdan başlayıp Make ve n8n ile otomasyon akışları, Python ile botlar, Claude Code ile bir mobil uygulama ve oturumlar arası hafızası olan yapay zekâ ajanları kurdum. Çoğu kendi işlerimde her gün çalışıyor. Aşağıdaki projeler, ne kurduğumu ve neyi nasıl çözdüğümü anlatıyor.</p>
+<div class="facts"><span>5 çalışan proje</span><span>3 yıldır piyasalarda</span><span>Uzaktan veya hibrit</span></div>
+</div>
+<div class="metro">
+<h2>Öğrenme hattım: araçtan araca, her durakta çalışan bir proje</h2>
+<ol class="track">
+<li style="--c:var(--red)"><i></i><div><strong>Make</strong><small>Haber ve fiyat botları</small></div></li>
+<li style="--c:var(--blue)"><i></i><div><strong>n8n</strong><small>Sinyal alarmları, e-posta gönderimi</small></div></li>
+<li style="--c:var(--amber)"><i></i><div><strong>Python</strong><small>Lead toplama botu</small></div></li>
+<li style="--c:var(--green)"><i></i><div><strong>Claude Code</strong><small>Mobil uygulama</small></div></li>
+<li style="--c:var(--black)"><i></i><div><strong>Ajanlar</strong><small>Hafıza, zamanlanmış görevler</small></div></li>
+</ol>
+</div>
+</div></header>
+
+<style>
+#projeler{border-top:1px solid var(--line)}
+#projeler>.wrap>h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
+#projeler>.wrap>p{color:var(--mute);margin:0 0 clamp(24px,3vw,40px);max-width:62ch}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(18px,3vw,44px);padding-block:clamp(24px,3vw,40px);border-top:6px solid var(--c)}
+.case:first-of-type{border-top-width:6px}
+.case h3{font-size:clamp(24px,2.6vw,32px)}
+.case .tag{display:inline-block;margin-top:12px;color:var(--mute);font-size:15px}
+.case .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.case .tools span{background:var(--soft);border-radius:8px;padding:4px 10px;font-size:14px;font-weight:500}
+.case dl{margin:0;display:grid;gap:14px}
+.case dt{font-weight:800;font-size:15px;color:var(--c)}
+.case dd{margin:2px 0 0;max-width:70ch}
+.case ul{margin:4px 0 0;padding-left:20px}
+.case li{margin-bottom:4px}
+.case a.out{font-weight:700}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projeler"><div class="wrap">
+<h2>Projeler</h2>
+<p>Her proje aynı düzende: hangi sorunu çözüyor, ne kurdum, nerede takıldım ve sonuç ne oldu.</p>
+<div id="cases"></div>
+</div></section>
+
+<style>
+#beceriler{background:var(--soft)}
+#beceriler h2{font-size:clamp(30px,4vw,44px);margin-bottom:24px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(16px,2vw,28px)}
+.skills div{border-top:4px solid var(--ink);padding-top:14px}
+.skills h3{font-size:19px;margin-bottom:8px}
+.skills p{margin:0;color:var(--mute)}
+</style>
+<section class="band" id="beceriler"><div class="wrap">
+<h2>Kullandığım araçlar</h2>
+<div class="skills">
+<div><h3>Yapay zekâ ve ajanlar</h3><p>Claude Code, Claude ile zamanlanmış görevler ve tarayıcı ajanları, Obsidian tabanlı ajan hafızası, prompt yazımı</p></div>
+<div><h3>Otomasyon</h3><p>n8n, Make, Apify, Google Sheets, Gmail ve Telegram entegrasyonları, OAuth kurulumu, REST API'ler</p></div>
+<div><h3>Kod ve ürün</h3><p>Python, JavaScript, Expo (React Native), Supabase, Git ve GitHub</p></div>
+<div><h3>İçerik üretimi</h3><p>Kodla çizilen animasyon sistemi, ElevenLabs ile yapay zekâ seslendirme, kısa video formatları</p></div>
+</div>
+</div></section>
+
+<style>
+#iletisim .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+#iletisim h2{font-size:clamp(30px,4vw,44px)}
+#iletisim p{color:var(--mute);max-width:60ch}
+.contact{display:grid;gap:12px}
+.contact a{display:flex;justify-content:space-between;gap:12px;align-items:center;border:2px solid var(--ink);border-radius:12px;padding:14px 18px;text-decoration:none;font-weight:700;min-height:44px}
+.contact a span{color:var(--mute);font-weight:500;overflow-wrap:anywhere}
+.contact a:hover,.contact a:focus-visible{background:var(--ink);color:var(--bg)}
+.contact a:hover span,.contact a:focus-visible span{color:var(--bg)}
+@media(max-width:760px){#iletisim .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{padding:20px max(5vw,16px)}
+</style>
+<section class="band" id="iletisim"><div class="wrap">
+<div>
+<h2>Ne arıyorum</h2>
+<p>Yarı zamanlı, stajyer ya da proje bazlı yapay zekâ otomasyonu ve ajan rolleri. Özellikle şirketlerin tekrarlayan iş süreçlerini yapay zekâ ve otomasyonla hızlandırmak ilgimi çekiyor. Uzaktan veya hibrit çalışabilirim.</p>
+</div>
+<div class="contact">
+<a href="https://github.com/yaziqq">GitHub <span>github.com/yaziqq</span></a>
+</div>
+</div></section>
+
+<footer><div class="wrap">Umut Yağcı · Aralık 2026</div></footer>
+
+<script>
+{
+const cases=[
+{c:'var(--blue)',t:'Lead bulma ve soğuk e-posta sistemi',tag:'Satış otomasyonu',tools:['Apify','Python','n8n','Google Sheets','Gmail API'],
+sorun:'Ajanslara potansiyel müşteri listesi sunan bir hizmet için, belirli bir sektör ve şehirdeki firmaları bulup e-posta adresleriyle listelemek ve onlara kişiselleştirilmiş e-postayı elle uğraşmadan göndermek gerekiyordu.',
+kurdum:['Apify ile Google Haritalar taraması: sektör ve şehir verilince firmaları, web sitelerinden iletişim bilgileriyle birlikte topluyor.','Bu adımı Claude Code ile bir Python betiğine taşıdım: tek komutla çalışıyor, e-postası olmayan firmaları eleyip temiz bir CSV çıkarıyor.','n8n\'de 7 adımlı bir gönderim akışı: tablodan firmaları okuyor, her firmaya adına özel e-postayı Gmail üzerinden tek tek gönderecek, spam riskine karşı aralarda bekleyecek ve gönderileni tabloda işaretleyecek şekilde kurulu.'],
+takildim:'Bekleme adımı önceki verileri sildiği için gönderilen satır işaretlenemiyordu; eşleştirmeyi döngü adımından okuyarak çözdüm. Google OAuth kurulumunu (Cloud projesi, API\'ler, izin ekranı) sıfırdan yaptım.',
+sonuc:'İzmir\'deki 25 dijital ajansın taranmasından, e-postası olan 12 firmalık liste tek komutla çıkıyor. Gönderim akışı uçtan uca test edildi.'},
+{c:'var(--red)',t:'Piyasa takip ve alarm sistemi',tag:'Veri ve bildirim otomasyonu',tools:['Make','n8n','Twelve Data API','Google Sheets','Telegram','JavaScript'],
+sorun:'Takip ettiğim yapay zekâ şirketlerinin haberlerini ve fiyatlarını her gün elle kontrol etmek yerine, önemli bir hareket olduğunda haberdar olmak istiyordum.',
+kurdum:['Make\'te her pazartesi 8 yapay zekâ şirketinin haberlerini RSS\'ten tabloya çeken bir haber botu.','Hafta içi her gün fiyat ve günlük değişimi API\'den çekip tabloya yazan bir fiyat botu.','Hisse başına ayarlanabilir eşik: değişim eşiği aşınca Telegram\'a anında alarm.','Kripto ve forex için n8n\'e geçtim: 15 dakikada bir BTC, ETH, EUR/USD ve altın gibi 5 sembolü kontrol edip destek ya da direnç seviyesine gelince Telegram\'a sinyal gönderen akış.'],
+takildim:'Make\'in ücretsiz planı 2 aktif akışa izin veriyordu; şirket başına ayrı bot yerine hepsini tek bir döngülü akışta birleştirdim. Sık kontrol gerektiren kripto tarafında işlem limitine takılmamak için sistemi n8n\'e taşıdım.',
+sonuc:'Haber, fiyat ve alarm akışları çalışır durumda; uyarılar test edildi ve telefona geliyor.'},
+{c:'var(--green)',t:'Triphop mobil uygulaması',tag:'Claude Code ile ürün geliştirme',tools:['Claude Code','Expo','React Native','Supabase','MapLibre','GitHub'],
+sorun:'Turistlerin bulundukları şehirde etkinlik açıp birbirleriyle buluşabileceği bir harita uygulaması fikrini, ekip arkadaşıyla birlikte çalışan bir ilk sürüme dönüştürmek.',
+kurdum:['Expo ve Supabase ile proje altyapısı; e-posta ve şifreyle giriş, oturum koruması.','Satır düzeyinde güvenlik kurallarıyla korunan profil tablosu ve profil oluşturma ekranı.','Harita üzerinde etkinlik açma ve Harita, Planlar, Profil sekmeleri.','Kodun GitHub\'da dallarla yönetimi; ekip arkadaşı için ürün brifi.'],
+takildim:'Web\'de harita boş kalıyordu; harita kütüphanesinin arka plan dosyasını doğru yerden sunarak çözdüm.',
+sonuc:'Giriş, profil ve harita akışları web\'de ve iOS\'ta (Expo Go) test edildi.'},
+{c:'var(--black)',t:'İkinci beyin ve yapay zekâ ajanları',tag:'Ajan sistemi',tools:['Claude Code','Obsidian','AvenoxBeyin','Zamanlanmış görevler','Tarayıcı ajanı'],
+sorun:'Yapay zekâ ajanı her oturumda sıfırdan başlıyor; kararları, projeleri ve fikirleri unutmaması gerekiyordu.',
+kurdum:['Claude Code\'u Obsidian kasasına bağlayan açık kaynaklı bir hafıza sistemi kurup güncel tutuyorum; ajan her oturumda açık konuları okuyor, sonunda ne yaptığını kaydediyor.','Proje notları ve numaralı bir fikir havuzu; farklı sohbetler aynı hafızadan çalışıyor.','Her hafta belirli X hesaplarını tarayıp rapor yazacak ve bildirim gönderecek zamanlanmış bir ajan görevi.'],
+takildim:'Ajanın kalıcı bilgi notları oluşturmadığını fark ettim; nedenini inceleyip projenin GitHub sayfasında hata kaydı açtım.',
+sonuc:'Yapımcı sorunu gerçek bir hata olarak doğruladı ve düzeltme için iki pull request açıldı.',
+link:['Hata kaydı #1428','https://github.com/avenoxai/avenoxbeyin/issues/1428']},
+{c:'var(--amber)',t:'Yapay zekâ ile video üretimi',tag:'İçerik otomasyonu',tools:['Claude Code','Kodla çizim','ElevenLabs'],
+sorun:'Kısa videoları her seferinde baştan çizmeden, tutarlı karakterler ve seslendirmeyle hızlı üretebilmek.',
+kurdum:['Karakterleri ve sahneleri kodla çizen bir animasyon sistemi; karakterler her sahnede aynı kalıyor.','ElevenLabs ile yapay zekâ anlatıcı sesi ve kelimeye bağlı altyazı.','Telif süresi dolmuş klasik eserleri kısa bölümler hâlinde anlatan bir YouTube kanalı: Retold Classics.'],
+takildim:'Her eserin türüne göre çizim stili ve ses değişebilsin diye sistemi tek bir stile bağlamadan kurdum.',
+sonuc:'Kanalın ilk videosu, Poe\'nun The Tell-Tale Heart uyarlamasının birinci bölümü, yayında.'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+document.getElementById('cases').innerHTML=cases.map(k=>`<article class="case" style="--c:${k.c}">
+<div><h3>${esc(k.t)}</h3><span class="tag">${esc(k.tag)}</span><div class="tools">${k.tools.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>
+<dl><div><dt>Sorun</dt><dd>${esc(k.sorun)}</dd></div>
+<div><dt>Ne kurdum</dt><dd><ul>${k.kurdum.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></dd></div>
+<div><dt>Nerede takıldım, nasıl çözdüm</dt><dd>${esc(k.takildim)}</dd></div>
+<div><dt>Sonuç</dt><dd>${esc(k.sonuc)}${k.link?` <a class="out" href="${esc(k.link[1])}">${esc(k.link[0])}</a>`:''}</dd></div></dl>
+</article>`).join('');
+}
+</script>
+</body>
+</html>
